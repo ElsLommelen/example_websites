@@ -18,16 +18,7 @@ jobs:
           path: "source/flanders_minimal_en_lokaal"
           output: "output/flanders_minimal_en"
           extra-packages:
-            crosstalk
-            DT
-            inbo/flandersqmd#7
-            inbo/forrescalc@bugfix
-            frictionless
-            inbo/INBOtheme
-            kableExtra
-            knitr
-            plotly
-            tidyverse
+            inbo/flandersqmd#15
 
   publish:
     name: deploy-gh-pages
