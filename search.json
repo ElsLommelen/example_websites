@@ -1,0 +1,34 @@
+[
+  {
+    "objectID": "introduction.html",
+    "href": "introduction.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "Introduction\nTO DO",
+    "crumbs": [
+      "Home",
+      "introduction"
+    ]
+  },
+  {
+    "objectID": "bibliography.html",
+    "href": "bibliography.html",
+    "title": "Bibliography",
+    "section": "",
+    "text": "Bibliography",
+    "crumbs": [
+      "Home",
+      "bibliography"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Abstract",
+    "section": "",
+    "text": "Abstract\n\nThis section can serve as the homepage of the website. It could give the reader an introduction, overview or summary. \nTO DO\nDummy reference to (R Core Team, 2026). Only remove after including other references or after removing the bibliography file bibliography.md.\n\n\n\n\n\nReferences\n\nR Core Team (2026). R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. https://doi.org/10.32614/R.manuals.",
+    "crumbs": [
+      "Home"
+    ]
+  }
+]
