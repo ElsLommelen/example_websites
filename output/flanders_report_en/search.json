@@ -1,0 +1,56 @@
+[
+  {
+    "objectID": "samenvatting.html",
+    "href": "samenvatting.html",
+    "title": "Samenvatting",
+    "section": "",
+    "text": "Samenvatting\nTO DO",
+    "crumbs": [
+      "Cover",
+      "samenvatting"
+    ]
+  },
+  {
+    "objectID": "introduction.html",
+    "href": "introduction.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "Introduction\nTO DO",
+    "crumbs": [
+      "Cover",
+      "introduction"
+    ]
+  },
+  {
+    "objectID": "bibliography.html",
+    "href": "bibliography.html",
+    "title": "Bibliography",
+    "section": "",
+    "text": "Bibliography",
+    "crumbs": [
+      "Cover",
+      "bibliography"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "English website in Flanders style",
+    "section": "",
+    "text": "English website in Flanders styleOptional subtitleWritten byEls Lommelen , Research Institute for Nature and Forest (INBO)Thierry Onkelinx , Research Institute for Nature and Forest (INBO)Reviewed byHans Van Calster , Research Institute for Nature and Forest (INBO)DOI10.5281/zenodo.18714430Published during9999ISSN1782-9054Responsible publisherHilde EggermontThe Research Institute for Nature and Forest (INBO) is the research institute of the Flemish government that underpins and evaluates biodiversity policy and management by means of independent applied scientific research, data and knowledge sharing.LocationINBO Brussels, Herman Teirlinckgebouw, Havenlaan 88 bus 73, 1000 Brussels vlaanderen.be/inboWay of quoting Lommelen, E. &  Onkelinx, T. (9999) English website in Flanders style. Optional subtitle. Reports of the Research Institute for Nature and Forest 9999(3.14). Research Institute for Nature and Forest, Brussels. DOI: 10.5281/zenodo.18714430Export reference toBibTexRISCSL-JSON@TechReport{\n  author = {Lommelen, Els and Onkelinx, Thierry},\n  title = {English website in Flanders style.  Optional subtitle.},\n  institution = {Research Institute for Nature and Forest},\n  address = {Brussels},\n  year = {9999},\n  number = {9999 (3.14)},\n  doi = {10.5281/zenodo.18714430},\n  type = {techreport}\n}\nTY  - RPRT\nAU  - Lommelen, Els\nAU  - Onkelinx, Thierry\nTI  - English website in Flanders style.  Optional subtitle.\nDO  - 10.5281/zenodo.18714430\nPB  - Research Institute for Nature and Forest\nCY  - Brussels\nPY  - 9999\nER  -\n{\n  \"type\":\"report\",\n  \"title\":\"English website in Flanders style.  Optional subtitle.\",\n  \"author\":[\n    {\n      \"family\":\"Lommelen\",\n      \"given\":\"Els\"\n    },\n    {\n      \"family\":\"Onkelinx\",\n      \"given\":\"Thierry\"\n    }\n  ],\n  \"DOI\":\"10.5281/zenodo.18714430\",\n  \"issued\":{\"date-parts\":[[9999]]},\n  \"publisher\":\"Research Institute for Nature and Forest\",\n  \"publisher-place\":\"Brussels\"\n}\nCover photoDetail of a leaf. Photo by Skyler Ewing via PexelsThis study was commissioned byINBO BrusselVAC Brussel ‐ Herman TeirlinckHavenlaan 88 bus 731000 BrusselThis study was conducted in collaboration withINBO BrusselVAC Brussel ‐ Herman TeirlinckHavenlaan 88 bus 731000 Brussel\n\nAbstract\n\nThis section provides a brief summary of the report. It should give the reader an overview of the main findings and conclusions. \nTO DO\nDummy reference to (R Core Team, 2026). Only remove after including other references or after removing the bibliography file bibliography.md.\n\n\n\n\n\nReferences\n\nR Core Team (2026). R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria. https://doi.org/10.32614/R.manuals.",
+    "crumbs": [
+      "Cover"
+    ]
+  },
+  {
+    "objectID": "recommendations.html",
+    "href": "recommendations.html",
+    "title": "Recommendations for management and / or policy",
+    "section": "",
+    "text": "Recommendations for management and / or policy\nTO DO",
+    "crumbs": [
+      "Cover",
+      "recommendations"
+    ]
+  }
+]

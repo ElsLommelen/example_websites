@@ -1,0 +1,112 @@
+project:
+  type: website
+  preview:
+    port: 4201
+    browser: true
+  render:
+  - '*.md'
+  - '*.qmd'
+  - '!LICENSE.md'
+  - '!README.md'
+  output-dir: ../../output/flanders_footer_colophon_fr
+execute:
+  echo: false
+  warnings: true
+  errors: true
+  message: true
+  freeze: false
+  cache: false
+format:
+  flandersqmd-website-html: default
+lang: fr-FR
+flandersqmd:
+  entity: INBO
+  level: 1
+  title: Style de site web footer colophon en français
+  subtitle: Pas de sous-titre
+  shorttitle: flanders-footer-colophon-fr
+  author:
+  - name:
+      given: Els
+      family: Lommelen
+    email: els.lommelen@inbo.be
+    orcid: 0000-0002-3481-5684
+    affiliation:
+    - Institut de Recherche sur la Nature et les Forêts (INBO)
+    corresponding: true
+  - name:
+      given: Thierry
+      family: Onkelinx
+    email: thierry.onkelinx@inbo.be
+    orcid: 0000-0001-8804-4216
+    affiliation:
+    - Institut de Recherche sur la Nature et les Forêts (INBO)
+  reviewer:
+  - name:
+      given: Hans
+      family: Van Calster
+    email: hans.vancalster@inbo.be
+    orcid: 0000-0001-8595-8426
+    affiliation:
+    - Institut de Recherche sur la Nature et les Forêts (INBO)
+  rightsholder:
+  - name:
+      given: Institut de Recherche sur la Nature et les Forêts (INBO)
+    email: info@inbo.be
+    ror: 00j54wy13
+  funder:
+  - name:
+      given: Institut de Recherche sur la Nature et les Forêts (INBO)
+    email: info@inbo.be
+    ror: 00j54wy13
+  community: inbo
+  year: 9999
+  doi: 10.5281/zenodo.18714430
+  url: https://inbo.github.io/flandersqmd-website/
+  public_website: true
+  colophon: true
+  client:
+    - INBO Brussel
+    - VAC Brussel ‐ Herman Teirlinck
+    - Havenlaan 88 bus 73
+    - 1000 Brussel
+  clienturl: https://www.vlaanderen.be/inbo/en-gb
+  clientlogo: media/logo.jpg
+  cooperation:
+    - INBO Brussel
+    - VAC Brussel ‐ Herman Teirlinck
+    - Havenlaan 88 bus 73
+    - 1000 Brussel
+  cooperationurl: https://www.vlaanderen.be/inbo/en-gb
+  cooperationlogo: media/logo.jpg
+website:
+  page-footer:
+    left: '{{< authors >}}'
+    center: '{{< inbo_info >}}'
+    right: '{{< reference >}}'
+  navbar:
+    pinned: true
+    right:
+    - icon: linkedin
+      href: https://www.linkedin.com/company/inbo-research-institute-for-nature-and-forest/
+    - icon: bluesky
+      href: https://bsky.app/profile/inbo.be
+    - icon: facebook
+      href: https://www.facebook.com/INBOVlaanderen/
+    left:
+    - text: Home
+      file: index.md
+    - text: Introduction
+      file: introduction.md
+  sidebar:
+    logo: _extensions/inbo/flandersqmd-website/img/INSTvoorNatuur_eng_zwart.png
+    logo-href: https://www.vlaanderen.be/inbo/en-gb
+    style: docked
+    contents:
+    - text: Home
+      file: index.md
+    - text: introduction
+      file: introduction.md
+    - text: bibliographie
+      file: bibliographie.md
+bibliography: references.bib

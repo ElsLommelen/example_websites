@@ -1,0 +1,56 @@
+[
+  {
+    "objectID": "samenvatting.html",
+    "href": "samenvatting.html",
+    "title": "Samenvatting",
+    "section": "",
+    "text": "Samenvatting\nTO DO",
+    "crumbs": [
+      "Cover",
+      "samenvatting"
+    ]
+  },
+  {
+    "objectID": "introduction.html",
+    "href": "introduction.html",
+    "title": "Introduction",
+    "section": "",
+    "text": "Introduction\nTO DO",
+    "crumbs": [
+      "Cover",
+      "introduction"
+    ]
+  },
+  {
+    "objectID": "bibliographie.html",
+    "href": "bibliographie.html",
+    "title": "Bibliographie",
+    "section": "",
+    "text": "Bibliographie",
+    "crumbs": [
+      "Cover",
+      "bibliographie"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Site-web en français",
+    "section": "",
+    "text": "Site-web en françaisPas de sous-titreÉcrit parEls Lommelen , Institut de Recherche sur la Nature et les Forêts (INBO)Thierry Onkelinx , Institut de Recherche sur la Nature et les Forêts (INBO)Examiné parHans Van Calster , Institut de Recherche sur la Nature et les Forêts (INBO)DOI10.5281/zenodo.18714430Publié en9999ISSN1782-9054Éditeur responsableHilde Eggermontl'Institut de Recherche sur la Nature et les Forêts ('Instituut voor Natuur- en Bosonderzoek', INBO) est l'institut de recherche du gouvernement flamand, qui étaye et évalue la politique et la gestion en matière de biodiversité par la recherche scientifique appliquée indépendante, l'intégration et la dissémination publique de données et de connaissances.AdresseINBO Bruxelles, Herman Teirlinckgebouw, Avenu du Port 88 boîte 73, 1000 Bruxelles vlaanderen.be/inboCitation recommandée Lommelen, E. &  Onkelinx, T. (9999) Site-web en français. Pas de sous-titre. Rapports de l'Institut de Recherche sur la Nature et les Forêts 9999(3.14). l'Institut de Recherche sur la Nature et les Forêts, Bruxelles. DOI: 10.5281/zenodo.18714430Exporter la référence àBibTexRISCSL-JSON@TechReport{\n  author = {Lommelen, Els and Onkelinx, Thierry},\n  title = {Site-web en français.  Pas de sous-titre.},\n  institution = {l'Institut de Recherche sur la Nature et les Forêts},\n  address = {Bruxelles},\n  year = {9999},\n  number = {9999 (3.14)},\n  doi = {10.5281/zenodo.18714430},\n  type = {techreport}\n}\nTY  - RPRT\nAU  - Lommelen, Els\nAU  - Onkelinx, Thierry\nTI  - Site-web en français.  Pas de sous-titre.\nDO  - 10.5281/zenodo.18714430\nPB  - l'Institut de Recherche sur la Nature et les Forêts\nCY  - Bruxelles\nPY  - 9999\nER  -\n{\n  \"type\":\"report\",\n  \"title\":\"Site-web en français.  Pas de sous-titre.\",\n  \"author\":[\n    {\n      \"family\":\"Lommelen\",\n      \"given\":\"Els\"\n    },\n    {\n      \"family\":\"Onkelinx\",\n      \"given\":\"Thierry\"\n    }\n  ],\n  \"DOI\":\"10.5281/zenodo.18714430\",\n  \"issued\":{\"date-parts\":[[9999]]},\n  \"publisher\":\"l'Institut de Recherche sur la Nature et les Forêts\",\n  \"publisher-place\":\"Bruxelles\"\n}\nPhoto de couvertureDetail of a leaf. Photo by Skyler Ewing via PexelsCette étude a été commandée parINBO BrusselVAC Brussel ‐ Herman TeirlinckHavenlaan 88 bus 731000 BrusselCette étude a été menée en collaboration avecINBO BrusselVAC Brussel ‐ Herman TeirlinckHavenlaan 88 bus 731000 Brussel\n\nRésumé\n\nThis section provides a brief summary of the report. It should give the reader an overview of the main findings and conclusions. \nTO DO\nDummy reference to (R Core Team, 2026). Only remove after including other references or after removing the bibliography file bibliographie.md.\n\n\n\n\n\nLes références\n\nR Core Team (2026). R: A Language and Environment for Statistical Computing. R Foundation for Statistical Computing, Vienna, Austria. https://doi.org/10.32614/R.manuals.",
+    "crumbs": [
+      "Cover"
+    ]
+  },
+  {
+    "objectID": "recommandations.html",
+    "href": "recommandations.html",
+    "title": "Recommandations pour la gestion et / ou la politique",
+    "section": "",
+    "text": "Recommandations pour la gestion et / ou la politique\nTO DO",
+    "crumbs": [
+      "Cover",
+      "recommandations"
+    ]
+  }
+]

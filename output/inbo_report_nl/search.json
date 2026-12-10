@@ -1,0 +1,56 @@
+[
+  {
+    "objectID": "referenties.html",
+    "href": "referenties.html",
+    "title": "Referenties",
+    "section": "",
+    "text": "Referenties",
+    "crumbs": [
+      "Cover",
+      "referenties"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Website in report stijl",
+    "section": "",
+    "text": "Website in report stijlGeen optionele subtitelGeschreven doorEls Lommelen , Instituut voor Natuur- en Bosonderzoek (INBO)Thierry Onkelinx , Instituut voor Natuur- en Bosonderzoek (INBO)Nagelezen doorHans Van Calster , Instituut voor Natuur- en Bosonderzoek (INBO)DOI10.5281/zenodo.18714430Gepubliceerd in9999ISSN1782-9054Verantwoordelijke uitgeverHilde EggermontHet INBO is het onderzoeksinstituut van de Vlaamse overheid dat via onafhankelijk toegepast wetenschappelijk onderzoek, data- en kennisontsluiting het biodiversiteitsbeleid en -beheer onderbouwt en evalueert.VestigingINBO Brussel, Herman Teirlinckgebouw, Havenlaan 88 bus 73, 1000 Brussel vlaanderen.be/inboWijze van citeren Lommelen, E. &  Onkelinx, T. (9999) Website in report stijl. Geen optionele subtitel. Rapporten van het Instituut voor Natuur- en Bosonderzoek 9999(3.14). Instituut voor Natuur- en Bosonderzoek, Brussel. DOI: 10.5281/zenodo.18714430Exporteer referentie alsBibTexRISCSL-JSON@TechReport{\n  author = {Lommelen, Els and Onkelinx, Thierry},\n  title = {Website in report stijl.  Geen optionele subtitel.},\n  institution = {Instituut voor Natuur- en Bosonderzoek},\n  address = {Brussel},\n  year = {9999},\n  number = {9999 (3.14)},\n  doi = {10.5281/zenodo.18714430},\n  type = {techreport}\n}\nTY  - RPRT\nAU  - Lommelen, Els\nAU  - Onkelinx, Thierry\nTI  - Website in report stijl.  Geen optionele subtitel.\nDO  - 10.5281/zenodo.18714430\nPB  - Instituut voor Natuur- en Bosonderzoek\nCY  - Brussel\nPY  - 9999\nER  -\n{\n  \"type\":\"report\",\n  \"title\":\"Website in report stijl.  Geen optionele subtitel.\",\n  \"author\":[\n    {\n      \"family\":\"Lommelen\",\n      \"given\":\"Els\"\n    },\n    {\n      \"family\":\"Onkelinx\",\n      \"given\":\"Thierry\"\n    }\n  ],\n  \"DOI\":\"10.5281/zenodo.18714430\",\n  \"issued\":{\"date-parts\":[[9999]]},\n  \"publisher\":\"Instituut voor Natuur- en Bosonderzoek\",\n  \"publisher-place\":\"Brussel\"\n}\nFoto coverDetail of a leaf. Photo by Skyler Ewing via PexelsDit onderzoek werd uitgevoerd in opdracht vanINBO BrusselVAC Brussel ‐ Herman TeirlinckHavenlaan 88 bus 731000 BrusselDit onderzoek werd uitgevoerd in samenwerking metINBO BrusselVAC Brussel ‐ Herman TeirlinckHavenlaan 88 bus 731000 Brussel\n\nSamenvatting\n\nThis section provides a brief summary of the report. It should give the reader an overview of the main findings and conclusions. \nTO DO\nDummy reference to (R Core Team, 2026). Only remove after including other references or after removing the bibliography file referenties.md.\n\n\n\n\n\nReferenties\n\nR Core Team (2026). R: A Language and Environment for Statistical Computing. R Foundation for Statistical Computing, Vienna, Austria. https://doi.org/10.32614/R.manuals.",
+    "crumbs": [
+      "Cover"
+    ]
+  },
+  {
+    "objectID": "aanbevelingen.html",
+    "href": "aanbevelingen.html",
+    "title": "Aanbevelingen voor het beleid",
+    "section": "",
+    "text": "Aanbevelingen voor het beleid\nTO DO",
+    "crumbs": [
+      "Cover",
+      "aanbevelingen"
+    ]
+  },
+  {
+    "objectID": "abstract.html",
+    "href": "abstract.html",
+    "title": "Abstract",
+    "section": "",
+    "text": "Abstract\nTO DO",
+    "crumbs": [
+      "Cover",
+      "abstract"
+    ]
+  },
+  {
+    "objectID": "inleiding.html",
+    "href": "inleiding.html",
+    "title": "Inleiding",
+    "section": "",
+    "text": "Inleiding\nTO DO",
+    "crumbs": [
+      "Cover",
+      "inleiding"
+    ]
+  }
+]
