@@ -1,0 +1,25 @@
+on:
+  push:
+    branches-ignore:
+      - gh-pages
+
+name: check-project
+
+jobs:
+  check-src:
+    runs-on: ubuntu-24.04
+    name: "check project with checklist"
+    env:
+      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+      RSPM: "https://packagemanager.posit.co/cran/__linux__/noble/latest"
+    permissions:
+      contents: read
+    steps:
+      - name: "Check project with checklist"
+        uses: inbo/actions/check_project@main
+        with:
+          cmd: |
+            Rscript -e 'install.packages("pak")'
+            Rscript -e 'pak::pkg_install("inbo/flandersqmd#7")'
+            Rscript -e 'pak::pkg_install("inbo/citeme@devel")'
+            Rscript -e 'pak::pkg_install("inbo/checklist@devel")'
